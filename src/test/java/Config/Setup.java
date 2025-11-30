@@ -19,8 +19,9 @@ public class Setup {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 
     }
-//    @AfterTest
-//    public void closebrowser(){
-//    driver.quit();
-//    }
+   @AfterTest
+   public void closebrowser() throws InterruptedException {
+        Thread.sleep(1000);
+   driver.quit();
+   }
 }
